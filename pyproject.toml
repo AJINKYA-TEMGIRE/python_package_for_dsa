@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dsa-structures"
+version = "0.0.1"
+description = "Easy-to-use data structures package for students"
+readme = "README.md"
+authors = [
+  {name = "Ajinkya", email = "ajinkya.temgire0835@gmail.com"}
+]
+license = {file = "LICENSE"}
+requires-python = ">=3.7"
+
+[tool.setuptools]
+package-dir = {"" = ""}
+
+[tool.setuptools.packages.find]
+include = ["dsa_structures"]
