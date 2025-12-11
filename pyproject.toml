@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=77.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,13 +8,10 @@ version = "0.0.1"
 description = "Easy-to-use data structures package for students"
 readme = "README.md"
 authors = [
-  {name = "Ajinkya", email = "ajinkya.temgire0835@gmail.com"}
+    { name = "Ajinkya", email = "ajinkya.temgire0835@gmail.com" }
 ]
-license = {file = "LICENSE"}
+license = "MIT"
 requires-python = ">=3.7"
-
-[tool.setuptools]
-package-dir = {"" = ""}
 
 [tool.setuptools.packages.find]
 include = ["dsa_structures"]
